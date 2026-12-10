@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "figr": {
+      "type": "http",
+      "url": "https://mcp.figr.design/mcp"
+    }
+  }
+}
